@@ -1,0 +1,5 @@
+<svg class="flag-svg" viewBox="0 0 900 600" width="28" height="19" aria-label="Morocco">
+  <rect width="900" height="600" fill="#c1272d"/>
+  <path d="M450 183 L490 307 L620 307 L515 383 L555 507 L450 431 L345 507 L385 383 L280 307 L410 307 Z"
+        fill="none" stroke="#006233" stroke-width="22" stroke-linejoin="round"/>
+</svg>
