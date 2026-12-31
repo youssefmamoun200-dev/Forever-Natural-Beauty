@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#143D2C">
+  <title>Forever Natural Beauty | المغرب</title>
+  <link rel="icon" href="./images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrapper">
+    <div class="nav-top-row">
+      <a href="#" class="brand">
+        <img src="./images/logo.jpg" alt="Forever Natural Beauty" class="brand-logo" onerror="this.style.display='none'">
+        <span>Forever Natural Beauty</span>
+      </a>
+
+      <div class="top-search-wrap">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="searchInput" class="top-search-input"
+               placeholder="ابحث عن اسم المنتج أو المرجع..." autocomplete="off">
+      </div>
+
+      <nav class="links">
+        <div class="lang-switcher">
+          <button type="button" class="lang-circle-btn" id="langToggleBtn" aria-expanded="false" aria-label="Language">
+            <span id="currentLangFlagImg" class="flag-icon-wrap" aria-hidden="true">
+              <svg class="flag-svg" viewBox="0 0 900 600" width="20" height="14">
+                <rect width="900" height="600" fill="#c1272d"/>
+                <path d="M450 183 L490 307 L620 307 L515 383 L555 507 L450 431 L345 507 L385 383 L280 307 L410 307 Z"
+                      fill="none" stroke="#006233" stroke-width="22" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span id="currentLangCode">AR</span>
+          </button>
+
+          <div class="lang-dropdown hidden" id="langDropdown">
+            <button type="button" class="lang-option" data-lang="ar">
+              <span class="flag-pair">
+                <svg class="flag-svg" viewBox="0 0 900 600" width="20" height="14" aria-label="MA">
+                  <rect width="900" height="600" fill="#c1272d"/>
+                  <path d="M450 183 L490 307 L620 307 L515 383 L555 507 L450 431 L345 507 L385 383 L280 307 L410 307 Z"
+                        fill="none" stroke="#006233" stroke-width="22" stroke-linejoin="round"/>
+                </svg>
+                AR
+              </span>
+            </button>
+            <button type="button" class="lang-option" data-lang="fr">
+              <span class="flag-pair">
+                <svg class="flag-svg" viewBox="0 0 900 600" width="20" height="14" aria-label="FR">
+                  <rect width="300" height="600" x="0" fill="#0055a4"/>
+                  <rect width="300" height="600" x="300" fill="#ffffff"/>
+                  <rect width="300" height="600" x="600" fill="#ef4135"/>
+                </svg>
+                FR
+              </span>
+            </button>
+            <button type="button" class="lang-option" data-lang="en">
+              <span class="flag-pair">
+                <svg class="flag-svg" viewBox="0 0 60 30" width="20" height="14" aria-label="GB" style="border-radius:3px;overflow:hidden;">
+                  <rect width="60" height="30" fill="#012169"/>
+                  <path d="M0 0 L60 30 M60 0 L0 30" stroke="#ffffff" stroke-width="6"/>
+                  <path d="M0 0 L60 30 M60 0 L0 30" stroke="#c8102e" stroke-width="2.5"/>
+                  <path d="M30 0 V30 M0 15 H60" stroke="#ffffff" stroke-width="10"/>
+                  <path d="M30 0 V30 M0 15 H60" stroke="#c8102e" stroke-width="6"/>
+                </svg>
+                EN
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" class="btn-cart-icon" id="openCartBtn" aria-label="السلة">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<section class="tap-hint-banner">
+  <div class="container">
+    <h2 class="tap-hint-text" data-i18n="tapHint">اضغط على منتج لمعرفة تفاصيله</h2>
+  </div>
+</section>
+
+<main class="container" id="catalog">
+  <section class="category-tabs" aria-label="التصنيفات">
+    <button type="button" class="cat-tab active" data-cat="all">
+      <span class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>
+      </span>
+      <span class="cat-label" data-i18n="catAll">الكل</span>
+    </button>
+
+    <button type="button" class="cat-tab" data-cat="skincare">
+      <span class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+      </span>
+      <span class="cat-label" data-i18n="catSkincare">العناية بالبشرة</span>
+    </button>
+
+    <button type="button" class="cat-tab" data-cat="personal">
+      <span class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-6 8-12 0-3-2-5-5-5-1.5 0-2.5.8-3 2-.5-1.2-1.5-2-3-2-3 0-5 2-5 5 0 6 4 9 8 12Z"></path></svg>
+      </span>
+      <span class="cat-label" data-i18n="catPersonal">العناية الشخصية</span>
+    </button>
+
+    <button type="button" class="cat-tab" data-cat="supplements">
+      <span class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+      </span>
+      <span class="cat-label" data-i18n="catSupplements">المكملات الغذائية</span>
+    </button>
+
+    <button type="button" class="cat-tab" data-cat="fragrance">
+      <span class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v3H9z"></path><path d="M10 6v2"></path><path d="M14 6v2"></path><rect x="6" y="8" width="12" height="13" rx="4"></rect></svg>
+      </span>
+      <span class="cat-label" data-i18n="catFragrance">العطور</span>
+    </button>
+
+    <button type="button" class="cat-tab" data-cat="packs">
+      <span class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+      </span>
+      <span class="cat-label" data-i18n="catPacks">الباك</span>
+    </button>
+  </section>
+
+  <section class="catalog-header">
+    <div class="catalog-heading">
+      <h1 id="catalogTitle" data-i18n="allProductsTitle">جميع المنتجات</h1>
+      <span class="count-pill">
+        <span id="productsCountBadge">0</span>
+        <span data-i18n="productsLabel">منتج</span>
+      </span>
+    </div>
+
+    <div class="catalog-controls">
+      <div class="sort-box">
+        <label for="sortSelect" data-i18n="sortBy">ترتيب:</label>
+        <select id="sortSelect">
+          <option value="default" data-i18n="sortDefault">المقترحة</option>
+          <option value="price-asc" data-i18n="sortAsc">الأقل ثمناً</option>
+          <option value="price-desc" data-i18n="sortDesc">الأعلى ثمناً</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid" id="productsGrid" aria-live="polite"></section>
+</main>
+
+<!-- السلة الجانبية -->
+<div class="modal drawer-modal" id="cartModal" aria-hidden="true">
+  <div class="modal-card drawer-card">
+    <div class="modal-head">
+      <h3>🛒 <span id="drawerTitle" data-i18n="cart">السلة</span> (<span id="cartDrawerCount">0</span>)</h3>
+      <button type="button" class="close-btn" data-close="cartModal">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div id="cartView">
+        <div id="cartItems" class="cart-items-list"></div>
+      </div>
+
+      <form id="orderForm" class="hidden">
+        <button type="button" class="back-to-cart-btn" id="backToCartBtn">
+          ← <span data-i18n="backToCart">الرجوع إلى السلة</span>
+        </button>
+
+        <label><span data-i18n="fullName">الاسم الكامل</span>
+          <input type="text" id="custName" required minlength="2" maxlength="80" autocomplete="name">
+        </label>
+        <label><span data-i18n="phone">رقم الهاتف</span>
+          <input type="tel" id="custPhone" required maxlength="20" autocomplete="tel" placeholder="06XXXXXXXX">
+        </label>
+        <label><span data-i18n="city">المدينة</span>
+          <input type="text" id="custCity" required minlength="2" maxlength="60" autocomplete="address-level2">
+        </label>
+        <label><span data-i18n="address">العنوان</span>
+          <textarea id="custAddress" rows="2" required minlength="5" maxlength="200" autocomplete="street-address"></textarea>
+        </label>
+        <label><span data-i18n="paymentMethod">طريقة الدفع</span>
+          <select id="custPayment">
+            <option value="cod" data-i18n="payCod">الدفع عند الاستلام</option>
+          </select>
+        </label>
+      </form>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="cart-summary">
+        <div class="summary-line">
+          <span data-i18n="subtotalLabel">مجموع المنتوجات:</span>
+          <strong><span id="cartSubtotal">0</span> <span data-i18n="currency">درهم</span></strong>
+        </div>
+        <div class="summary-line">
+          <span data-i18n="shippingLabel">مصاريف التوصيل:</span>
+          <strong><span id="cartShipping">0</span> <span data-i18n="currency">درهم</span></strong>
+        </div>
+        <div class="summary-line final-total">
+          <strong data-i18n="finalTotalLabel">المجموع النهائي:</strong>
+          <strong><span id="cartTotal">0</span> <span data-i18n="currency">درهم</span></strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn-green full" id="proceedCheckoutBtn" data-i18n="checkoutBtn">إتمام الطلب</button>
+      <button type="submit" form="orderForm" class="btn-green full hidden" id="submitOrderBtn" data-i18n="confirmOrder">تأكيد الطلب عبر واتساب</button>
+      <button type="button" class="btn-outline-dark full" data-close="cartModal" data-i18n="continueShopping">متابعة التسوق</button>
+    </div>
+  </div>
+</div>
+
+<!-- النافذة المنبثقة للمنتج -->
+<div id="productLightbox" class="lightbox" aria-hidden="true">
+  <div class="lightbox-backdrop" data-close="true"></div>
+  <div class="lightbox-card" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="إغلاق">×</button>
+
+    <div class="lightbox-grid">
+      <div class="lightbox-media">
+        <div class="crop-box" id="lightboxCropBox">
+          <img id="lightboxImg" src="" alt="" />
+        </div>
+        <div id="lightboxSubName" class="lightbox-sub-name"></div>
+        <div id="lightboxRef" class="lightbox-ref"></div>
+        <button type="button" id="lightboxAddCart" class="btn-gold full">🛒 أضف إلى السلة</button>
+      </div>
+
+      <div class="lightbox-meta">
+        <div class="lightbox-header">
+          <h3 id="lightboxTitle"></h3>
+          <span id="lightboxRefBadge" class="lightbox-ref-badge"></span>
+        </div>
+
+        <div id="lightboxDetails" class="lightbox-details"></div>
+
+        <div class="lightbox-footer">
+          <p id="lightboxPrice" class="lightbox-price"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <img src="./images/logo.jpg" alt="Forever Natural Beauty" class="footer-logo" onerror="this.onerror=null;this.style.display='none'">
+    <p>©️ 2026 Forever Natural Beauty Maroc — الهاتف والطلبات: <a href="tel:0632487639">0632487639</a></p>
+  </div>
+</footer>
+
+<script src="./script.js?v=4"></script>
+</body>
+</html>
