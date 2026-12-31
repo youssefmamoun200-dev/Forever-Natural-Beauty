@@ -1753,7 +1753,7 @@ const DEFAULT_PRODUCTS = [
     "name_fr": "Savon Liquide Aloe",
     "name_en": "Aloe Liquid Soap",
     "ref": "633",
-    "image": "Aloe liquid Soap.jpeg",
+    "image": "Aloe Liquid Soap.jpeg",
     "category": "personal",
     "price": 255,
     "stock": 10,
